@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f2eb">
+    <meta name="description" content="Join Ram and Sita for an Indian-inspired wedding celebration.">
+    <title>Ram &amp; Sita — Wedding Invitation</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Ram and Sita, home">R <span>&amp;</span> S</a>
+      <p class="header-date" id="header-date">THURSDAY, APRIL 15, 2027</p>
+      <a class="header-admin" href="/admin">ADMIN LOGIN</a>
+      <button class="header-link open-invitation" type="button" aria-controls="invitation" aria-expanded="false">
+        THE INVITATION <span aria-hidden="true">↗</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> WITH THE LOVE OF OUR FAMILIES</p>
+          <h1 id="hero-title">Two hearts,<br><em>one beautiful</em><br>beginning.</h1>
+          <p class="hero-intro">Please join us for a joyful celebration<br>of love, family, and new beginnings.</p>
+          <div class="hero-names"><span id="hero-bride">RAM</span> <span class="ampersand">&amp;</span> <span id="hero-groom">SITA</span></div>
+          <p class="hero-date" id="hero-date">THURSDAY, APRIL 15, 2027</p>
+          <button class="text-link open-invitation" type="button" aria-controls="invitation" aria-expanded="false">
+            OPEN YOUR INVITATION <span aria-hidden="true">↓</span>
+          </button>
+        </div>
+
+        <button class="hero-photo open-invitation" id="hero-photo" type="button" aria-label="Open Ram and Sita's wedding invitation" aria-controls="invitation" aria-expanded="false">
+          <img
+            src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"
+            alt="A newly married couple celebrating together"
+            fetchpriority="high">
+          <span class="photo-caption">A day for the books <span aria-hidden="true">↗</span></span>
+          <span class="photo-stamp" aria-hidden="true"><span class="stamp-names"><span id="initial-bride">R</span><i>&amp;</i><span id="initial-groom">S</span></span><span class="stamp-flower">✿</span></span>
+          <span class="photo-prompt"><span aria-hidden="true">＋</span> TAP TO OPEN</span>
+        </button>
+        <div class="hero-footnote"><span>01</span> &nbsp; OUR NEXT CHAPTER</div>
+        <div class="hero-side-note">MADE OF LOVE · MADE TO BE SHARED</div>
+      </section>
+
+      <section class="invitation" id="invitation" hidden aria-labelledby="invitation-title">
+        <div class="invitation-heading section-wrap">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE HONOR OF YOUR PRESENCE</p>
+          <h2 id="invitation-title">With full hearts,<br><em>we invite you.</em></h2>
+          <p class="invitation-copy">Join us as we celebrate the beginning of our forever with the color, warmth, and joy of an Indian wedding. Your love and laughter would make our day complete.</p>
+        </div>
+
+        <div class="invite-card section-wrap">
+          <div class="invite-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+              alt="A warmly decorated wedding reception"
+              loading="lazy">
+          </div>
+          <div class="invite-card-copy">
+            <p class="eyebrow">PLEASE JOIN US TO CELEBRATE</p>
+            <p class="devanagari" lang="hi">शुभ विवाह</p>
+            <h3><span id="invite-bride">Ram</span> <span class="ampersand">&amp;</span><br><span id="invite-groom">Sita</span></h3>
+            <p class="invite-date" id="invite-date">THURSDAY, APRIL 15, 2027</p>
+            <p class="invite-venue" id="invite-venue">Venue details<br>to be announced</p>
+            <p class="attire-note"><span class="attire-label">ATTIRE</span> <span id="attire">Festive Indian or formal</span></p>
+            <div class="countdown" aria-label="Countdown to the wedding">
+              <div><strong id="days">—</strong><span>DAYS UNTIL</span></div>
+            </div>
+            <div id="rsvp-container"><p class="rsvp-note">KINDLY RSVP <span>CONTACT DETAILS TO FOLLOW</span></p></div>
+          </div>
+        </div>
+
+        <div class="details section-wrap">
+          <div class="details-intro">
+            <p class="eyebrow"><span class="eyebrow-line"></span> THE DAY, AT A GLANCE</p>
+            <h2>Save the<br><em>whole day.</em></h2>
+            <p>Come as you are, stay for the dancing. We can’t wait to see you.</p>
+          </div>
+          <div class="schedule" id="event-list"></div>
+        </div>
+
+        <div class="location">
+          <div class="location-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> VENUE DETAILS TO FOLLOW</p>
+            <h2>We can’t wait<br><em>to welcome you.</em></h2>
+            <p class="location-name" id="venue-name">LOCATION TO BE ANNOUNCED</p>
+            <p id="venue-address">Address and directions will be shared soon.</p>
+            <a class="text-link" id="map-link" href="#" target="_blank" rel="noreferrer" hidden>
+              GET DIRECTIONS <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="location-image" role="img" aria-label="A romantic garden venue surrounded by greenery"></div>
+        </div>
+
+        <footer class="site-footer">
+          <p class="eyebrow">CAN’T WAIT TO CELEBRATE WITH YOU</p>
+          <p class="footer-names"><span id="footer-bride">Ram</span> <span class="ampersand">&amp;</span> <span id="footer-groom">Sita</span></p>
+          <p class="footer-date" id="footer-date">THURSDAY, APRIL 15, 2027</p>
+          <button class="share-button" id="copy-link" type="button">SHARE THIS INVITATION <span aria-hidden="true">↗</span></button>
+          <p class="share-status" id="share-status" aria-live="polite"></p>
+          <a class="admin-link" href="/admin">ADMIN LOGIN</a>
+        </footer>
+      </section>
+      <p class="site-status" id="site-status" role="status" hidden></p>
+    </main>
+  </body>
+</html>

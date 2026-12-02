@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f2eb">
+    <title>Invitation Admin — Ram &amp; Sita</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin.css">
+    <script src="admin.js" defer></script>
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Return to the invitation">R <span>&amp;</span> S</a>
+      <a class="header-link" href="/">BACK TO INVITATION <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="admin-main">
+      <section class="admin-panel" id="login-panel" aria-labelledby="admin-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PRIVATE EDITOR</p>
+        <h1 id="admin-title">Welcome<br><em>back.</em></h1>
+        <p class="admin-intro">Sign in to update the wedding invitation.</p>
+        <form id="login-form" class="admin-form">
+          <label for="username">Username</label>
+          <input id="username" name="username" autocomplete="username" required maxlength="128">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="1024">
+          <button class="button button-dark" type="submit">SIGN IN <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="admin-status" id="login-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="admin-panel editor-panel" id="editor-panel" hidden aria-labelledby="editor-title">
+        <div class="editor-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> INVITATION DETAILS</p>
+            <h1 id="editor-title">Make it<br><em>yours.</em></h1>
+          </div>
+          <button class="text-button" id="logout-button" type="button">SIGN OUT</button>
+        </div>
+        <p class="admin-intro">Saving creates a commit in the invitation repository. Netlify publishes it after deployment.</p>
+        <form id="invitation-form" class="admin-form">
+          <div class="form-grid">
+            <div>
+              <label for="bride-name">Bride’s name</label>
+              <input id="bride-name" name="brideName" required maxlength="80">
+            </div>
+            <div>
+              <label for="groom-name">Groom’s name</label>
+              <input id="groom-name" name="groomName" required maxlength="80">
+            </div>
+            <div>
+              <label for="wedding-date">Wedding date</label>
+              <input id="wedding-date" name="date" type="date" required>
+            </div>
+            <div>
+              <label for="attire">Attire note</label>
+              <input id="attire" name="attire" required maxlength="160">
+            </div>
+          </div>
+
+          <label for="venue-name">Venue name <span>(optional)</span></label>
+          <input id="venue-name" name="venueName" maxlength="160">
+          <label for="venue-address">Venue address <span>(optional)</span></label>
+          <textarea id="venue-address" name="venueAddress" rows="2" maxlength="300"></textarea>
+          <label for="rsvp-email">RSVP email <span>(optional)</span></label>
+          <input id="rsvp-email" name="rsvpEmail" type="email" maxlength="254">
+
+          <h2 class="form-section-title">Celebration schedule</h2>
+          <div class="event-editor" id="event-editor"></div>
+          <button class="button button-dark save-button" id="save-button" type="submit">SAVE TO GITHUB <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="admin-status" id="editor-status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>

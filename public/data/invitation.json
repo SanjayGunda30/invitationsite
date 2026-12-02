@@ -1,0 +1,26 @@
+{
+  "brideName": "Ram",
+  "groomName": "Sita",
+  "date": "2027-04-15",
+  "venueName": "",
+  "venueAddress": "",
+  "rsvpEmail": "",
+  "attire": "Festive Indian or formal",
+  "events": [
+    {
+      "label": "WELCOME",
+      "title": "Baraat & welcome",
+      "description": "Join the joyful procession and greet our families."
+    },
+    {
+      "label": "CEREMONY",
+      "title": "Varmala & pheras",
+      "description": "Garland exchange and sacred wedding vows."
+    },
+    {
+      "label": "EVENING",
+      "title": "Sangeet, dinner & dancing",
+      "description": "Indian flavors, music, and a full dance floor."
+    }
+  ]
+}
